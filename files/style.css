@@ -1,0 +1,135 @@
+:root {
+    --color_pink50: #F9F6F7;
+    --color_pink100: #BD185D;
+    --color_green50: #EDF9F6;
+    --color_green100: #177D60;
+    --color_gray50: #EDEFF4;
+    --color_gray100: #81899A;
+    --color_light: #FFFFFF;
+    --color_dark: #000000;
+}
+
+*,
+::after,
+::before {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-size: 16px;
+    font-family: sans-serif;
+    line-height: 1.5;
+    letter-spacing: 0.5px;
+    background-color: var(--color_pink50);
+    padding: 24px;
+}
+
+#container {
+    max-width: 980px;
+    margin-inline: auto;
+}
+
+h1 {
+    font-size: 1.7rem;
+    font-weight: 900;
+}
+
+h2 {
+    font-size: 1.2rem;
+}
+
+h3 {
+    font-size: 0.7rem;
+    color: var(--color_green100);
+}
+
+.header div {
+    font-size: 0.7rem;
+    font-weight: 800;
+    color: var(--color_green100);
+}
+
+.header p {
+    font-size: 0.7rem;
+    color: var(--color_gray100);
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    column-gap: 25px;
+    margin-top: 25px;
+}
+
+.card_quiz {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.quiz {
+    background-color: var(--color_light);
+    padding: 12px;
+    border: 1px solid var(--color_gray50);
+    border-radius: 12px;
+}
+
+.card_quiz fieldset {
+    border-radius: 12px;
+    border: none;
+}
+
+.q, .ass {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    column-gap: 8px;
+}
+
+.q {
+    justify-content: flex-start;
+    font-weight: 600;
+    font-size: 0.9em;
+    margin-bottom: 5px;
+    /* transform:translateY(15px); */
+    background-color: transparent;
+}
+
+.q_id {
+    font-size: 0.8em;
+    font-weight: 900;
+    color: var(--color_pink100);
+    background-color: var(--color_pink50);
+    padding: 0.5em;
+    border-radius: 12px;
+} 
+
+.ass_answer {
+    display: flex;
+    column-gap: 5px;
+    align-items: center;
+    color: var(--color_gray100);
+    font-size: 0.8em;
+    background-color: var(--color_gray50);
+    width: 100%;
+    padding: 2px 6px;
+    border: 1px solid var(--color_gray50);
+    border-radius: 8px;
+}
+
+.ass_answer input {
+   width: 0.9em;
+   accent-color: var(--color_green100);
+}
+
+
+.card_check {
+    width: 250px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    background-color: var(--color_light);
+    padding: 25px;
+}
