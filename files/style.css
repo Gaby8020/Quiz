@@ -40,15 +40,11 @@ h2 {
     font-size: 1.2rem;
 }
 
-h3 {
-    font-size: 0.7rem;
-    color: var(--color_green100);
-}
 
 .header div {
     font-size: 0.7rem;
     font-weight: 800;
-    color: var(--color_green100);
+    color: var(--color_pink100);
 }
 
 .header p {
@@ -63,11 +59,14 @@ h3 {
     margin-top: 25px;
 }
 
-.card_quiz {
-    flex-grow: 1;
+.card {
     display: flex;
     flex-direction: column;
     row-gap: 10px;
+}
+
+.card_quiz {
+    flex-grow: 1;
 }
 
 .quiz {
@@ -94,7 +93,6 @@ h3 {
     font-weight: 600;
     font-size: 0.9em;
     margin-bottom: 5px;
-    /* transform:translateY(15px); */
     background-color: transparent;
 }
 
@@ -125,11 +123,91 @@ h3 {
    accent-color: var(--color_green100);
 }
 
-
 .card_check {
     width: 250px;
+    height: min-content;
     flex-grow: 0;
     flex-shrink: 0;
     background-color: var(--color_light);
     padding: 25px;
+    border-radius: 15px;
+}
+
+.card_check h2 {
+    font-size: 0.7em;
+    font-weight: 800;
+    color: var(--color_pink100);
+    background-color: var(--color_pink50);
+    width: max-content;
+    padding: 4px 8px;
+    border-radius: 8px;
+}
+
+.score {
+    display: flex;
+    flex-direction: column;
+    font-weight: 800;
+    margin-top: 12px;
+}
+
+.score_txt {
+    font-size: 0.9em;
+}
+
+.score_cote {
+    font-size: 2.5em;
+    color: var(--color_pink100);
+}
+
+.card_check p {
+    font-size: 0.8em;
+    color: var(--color_gray100);
+}
+
+.card_check ul {
+    list-style: none;
+    font-size: 0.8em;
+    border-block: 1px solid var(--color_gray50);
+    padding: 8px;
+    position: relative;
+}
+
+.card_check ul li {
+ display: flex;
+ align-items: center;
+}
+
+.card_check ul li::before {
+    content: "";
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    background-color: var(--color_pink100);
+    border-radius: 100%;
+    transform: translateX(-8px);
+}
+
+.card_check ul li:first-child::before {
+    background-color: var(--color_green100);
+}
+
+.btns {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    margin-block: 8px;
+}
+
+.btn {
+    cursor: pointer;
+    font-weight: 600;
+    background-color: var(--color_gray50);
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--color_gray50);
+}
+
+.btn_reset {
+    color: var(--color_light);
+    background-color: var(--color_pink100);
 }
